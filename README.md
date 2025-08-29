@@ -68,13 +68,5 @@ A passionate **Frontend Developer** and **UI/UX enthusiast** skilled in building
 
 ---
 
-## 🎮 GitHub Breakout (Live Contributions Game)  
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/breakout-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="images/breakout-light.svg" />
-    <img alt="Breakout Game" src="images/breakout-light.svg" />
-  </picture>
-</p>
 
 💬 Always open for collaborations and creative projects — drop me an email or connect on LinkedIn!  
